@@ -1,0 +1,81 @@
+#EXTM3U deinterlace=1 m3uautoload=1 refresh="7200" tvg-shift=0 cache=500 url-tvg="http://epg.team/tvteam.xml.7.2" x-tvg-url="http://epg.team/tvteam.xml.7.2" url-tvg="https://iptvx.one/epg/epg.xml.gz" x-tvg-url="https://iptvx.one/epg/epg.xml.gz" url-tvg="http://epg.one/epg.xml.gz" x-tvg-url="http://epg.one/epg.xml.gz" url-tvg="http://epg.team/tvteam.3.1.xml"
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_setanta_georgia.png?v=1732509566" tvg-name="GE: Setanta Sports 1 Georgia HD" catchup-days="14" group-title="Free",GE: Setanta Sports 1 Georgia HD
+http://158.101.222.193:88/georgia_play.php?id=setanta_georgia
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_setanta_sports_plus_georgia.png?v=1732509566" tvg-name="GE: Setanta Sports 2 Georgia HD" catchup-days="14" group-title="Free",GE: Setanta Sports 2 Georgia HD
+http://158.101.222.193:88/georgia_play.php?id=setanta_sports_plus_georgia
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_setanta_sports_3.png?v=1732509566" tvg-name="GE: Setanta Sports 3 Georgia HD" catchup-days="14" group-title="Free",GE: Setanta Sports 3 Georgia HD
+http://158.101.222.193:88/georgia_play.php?id=setanta_sports_3
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_silk_sport4.png?v=1732509566" tvg-name="GE: Silk Universal HD" catchup-days="14" group-title="Free",GE: Silk Universal HD
+http://158.101.222.193:88/georgia_play.php?id=silk_sport4
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_pirvelitv.png?v=1732509566" tvg-name="GE: Pirveli HD" catchup-days="14" group-title="Free",GE: Pirveli HD
+http://158.101.222.193:88/georgia_play.php?id=pirvelitv
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_rustavi2hqnew.png?v=1732509566" tvg-name="GE: Rustavi 2" catchup-days="14" group-title="Free",GE: Rustavi 2
+http://158.101.222.193:88/georgia_play.php?id=rustavi2hqnew
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_imedihd.png?v=1732509566" tvg-name="GE: Imedi" catchup-days="14" group-title="Free",GE: Imedi
+http://158.101.222.193:88/georgia_play.php?id=imedihd
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_gpb-global.png?v=1732509566" tvg-name="GE: 1 Arkhi HD" catchup-days="14" group-title="Free",GE: 1 Arkhi HD
+http://158.101.222.193:88/georgia_play.php?id=gpb-global
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_meore.png?v=1732509566" tvg-name="GE: 1 Arkhi Sport HD" catchup-days="14" group-title="Free",GE: 1 Arkhi Sport HD
+http://158.101.222.193:88/georgia_play.php?id=meore
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_euronewsgeorgia.png?v=1732509566" tvg-name="GE: EuroNews" catchup-days="14" group-title="Free",GE: EuroNews
+http://158.101.222.193:88/georgia_play.php?id=euronewsgeorgia
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_maestro.png?v=1732509566" tvg-name="GE: Maestro TV" catchup-days="14" group-title="Free",GE: Maestro TV
+http://158.101.222.193:88/georgia_play.php?id=maestro
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_boxtv.png?v=1732509566" tvg-name="БОКС ТВ" catchup-days="14" group-title="Free",БОКС ТВ
+http://158.101.222.193:88/georgia_play.php?id=boxtv
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_viasatsport.png?v=1732509566" tvg-name="Viasat Sport" catchup-days="14" group-title="Free",Viasat Sport
+http://158.101.222.193:88/georgia_play.php?id=viasatsport
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_amedia.png?v=1732509566" tvg-name="Amedia 1 HD" catchup-days="14" group-title="Free",Amedia 1 HD
+http://158.101.222.193:88/georgia_play.php?id=amedia
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_amedia2.png?v=1732509566" tvg-name="Amedia 2 HD" catchup-days="14" group-title="Free",Amedia 2 HD
+http://158.101.222.193:88/georgia_play.php?id=amedia2
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_amediahit.png?v=1732509566" tvg-name="Amedia Hit HD" catchup-days="14" group-title="Free,Amedia Hit HD
+http://158.101.222.193:88/georgia_play.php?id=amediahit
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_kinopremyerahd.png?v=1732509566" tvg-name="Кинопремьера HD" catchup-days="14" group-title="Free",Кинопремьера HD
+http://158.101.222.193:88/georgia_play.php?id=kinopremyerahd
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_muzhskoy.png?v=1732509566" tvg-name="Мужское кино HD" catchup-days="14" group-title="Free",Мужское кино HD
+http://158.101.222.193:88/georgia_play.php?id=muzhskoy
+#EXTINF:-1 catchup="flussonic" provider="MyVideo" tvg-logo="https://www.myvideo.ge/v3_imgs/tv/tv_bbc.png?v=1732509566" tvg-name="BBC World News Europe" catchup-days="14" group-title="Free",BBC World News Europe
+http://158.101.222.193:88/georgia_play.php?id=bbc
+#EXTINF:-1 group-title="Free",RAI 1 HD
+http://169.150.223.25/Rai1/index.m3u8
+#EXTINF:-1 group-title="Free",RAI 2 HD
+http://169.150.223.25/Rai2/index.m3u8
+#EXTINF:-1 group-title="Free",Rai 3 HD
+http://169.150.223.25/Rai3/index.m3u8
+#EXTINF:-1 group-title="Free",Rai Sport HD
+http://169.150.223.25/RaiSport/index.m3u8
+#EXTINF:-1 group-title="Free",Sat1
+https://s6.hopslan.com/sat1z/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Free",Arte
+https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
+#EXTINF:-1 group-title="Free",Das Erste
+https://s6.hopslan.com/ardX/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Free",DW
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream01/streamPlaylist.m3u8
+#EXTINF:-1 group-title="Free",CITYNEWS
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-3MBPS.m3u8
+#EXTINF:-1 group-title="Free",France
+https://dash4.antik.sk/live/test_france24_france/playlist.m3u8
+#EXTINF:-1 group-title="Free",Cantabria
+https://limited12.todostreaming.es/live/ptvcantabria-livestream.m3u8
+#EXTINF:-1 group-title="Free",CCTV
+http://74.91.26.218:82/live/cctv1hd.m3u8
+#EXTINF:-1 group-title="Free",China Travel
+https://amg01314-amg01314c7-distrotv-us-10219.playouts.now.amagi.tv/playlist/amg01314-cgtn-cgtnchinatravel-distrotvus/playlist.m3u8
+#EXTINF:-1 group-title="Free",ERT1
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT1/default/index.m3u8
+#EXTINF:-1 group-title="Free",ERT2
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT2/default/index.m3u8
+#EXTINF:-1 group-title="Free",CH14
+https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Free",CH11
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Free",TRT1
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Free",TRT HABER
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Free",ESPRESO TV
+https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8
+#EXTINF:-1 group-title="Free",Dnipro
+http://vcdn1.produck.company:1935/out/dtv/playlist.m3u8
